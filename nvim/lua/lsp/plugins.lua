@@ -4,6 +4,10 @@ vim.pack.add({
     { src = "https://github.com/nvim-treesitter/nvim-treesitter" }
 });
 
+-- cmp
+require("cmp-config");
+require("lsp/cmp");
+
 -- trouble.nvim
 require("trouble").setup();
 
@@ -16,9 +20,14 @@ local tid = require("tiny-inline-diagnostic");
 tid.setup();
 tid.enable();
 
--- vim.api.nvim_create_autocmd("LspAttach", {
---     pattern = "*",
---     callback = function ()
---         vim.treesitter.start();
---     end
--- });
+vim.api.nvim_create_autocmd("LspAttach", {
+    pattern = "*",
+    callback = function (ev)
+        local client = vim.lsp.get_client_by_id(ev.data.client_id);
+        if client == nil or client.server_capabilities.semanticTokensProvider ~= nil then
+            return;
+        end
+
+        pcall(vim.treesitter.start, ev.buf);
+    end
+});
