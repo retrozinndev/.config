@@ -24,17 +24,16 @@ hl.config {
         shadow = {
             enabled = true;
             range = 5;
-            render_power = 8;
+            render_power = 4;
         };
 
         blur = {
+            noise = 0.2;
             enabled = true;
-            new_optimizations = true;
 
-            size = 0;
+            size = 1;
             passes = 6;
-            vibrancy = 6;
-            popups = false;
+            popups = true;
         };
     };
 
@@ -44,6 +43,7 @@ hl.config {
 
     misc = {
         animate_manual_resizes = true;
+        splash_font_family = "Adwaita Sans";
     };
 
     animations = {

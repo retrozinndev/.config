@@ -29,6 +29,20 @@ hl.window_rule({
     float = true;
     center = true;
 });
+hl.window_rule({
+    name = "fix-epicgameslauncher-notifications";
+    match = {
+        class = "EpicGamesLaucher";
+        title = "[Nn]otifications";
+    };
+
+    float = true;
+    pin = true;
+    no_blur = true;
+    move = {
+        "window_w * 0.5", "monitor_h / 2"
+    };
+});
 
 hl.window_rule({
     name = "fix-bigpicture-fs";

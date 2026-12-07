@@ -1,7 +1,9 @@
 source ./utils
 
+export XDG_CONFIG_HOME=${XDG_CONFIG_HOME:-"$HOME/.config"}
+export XDG_CACHE_HOME=${XDG_CACHE_HOME:-"$HOME/.cache"}
+
 export MANPAGER="nvim +Man!"
-export MPD_HOST="$XDG_RUNTIME_DIR/mpd.sock"
 export JAVA_HOME="/usr/lib/jvm/java-17-openjdk"
 export OMP_CONFIG="/usr/share/oh-my-posh/themes/catppuccin_mocha.omp.json"
 export OMP_CACHE="$XDG_CACHE_HOME/oh-my-posh"
