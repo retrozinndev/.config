@@ -5,7 +5,7 @@ vim.pack.add({
 });
 
 -- cmp
-require("cmp-config");
+require("lsp/completion");
 require("lsp/cmp");
 
 -- trouble.nvim
