@@ -1,27 +1,35 @@
-# `retrozinndev/.config`
-My personal dotfiles for [colorshell](https://github.com/retrozinndev/colorshell).
+# `.config/`
+my personal configuration files(also known as dotfiles) :3
 
-Includes configs like `fastfetch`, `kitty`, `neovim` and `Hyprland` + `colorshell` configs.
+it includes the following configs(which can be installed separately):
+- `fastfetch`
+- `foot`
+- `neovim`
+- `Hyprland`
+- `colorshell`
 
-Also, this config implements support for [XDG Autostart](https://wiki.archlinux.org/title/XDG_Autostart) even if you're not using 
-[UWSM](https://wiki.archlinux.org/title/Universal_Wayland_Session_Manager)! (you need to manually enable it inside `autostart.lua`)
+also, the `Hyprland` config implements an [XDG Autostart](https://wiki.archlinux.org/title/XDG_Autostart)-like
+feature. it gets enabled automatically if the current session is not running under
+[UWSM](https://wiki.archlinux.org/title/Universal_Wayland_Session_Manager).
+you can manually disable this behavior by disabling the `autostart` field under the
+`$XDG_CONFIG_HOME/hypr/autostart.lua` module.
 
 ## Neovim
-This repo includes my neovim configuration. See [`nvim/`](./nvim)
+this repo includes my neovim configuration. See [`nvim/`](./nvim)
 
 ## Installation
-You can install these by running the `apply.sh` script. If you don't want/or want to install a specific config,
-you can choose to install configs individually, making it prompt you for every single config.
+you can install these by running the `apply.sh` script. If you don't want or want to install a specific config,
+you can choose to install them individually, it'll prompt you for every config.
 
-Manual installation is also an option :D
+manual installation is also an option, as always :p
 
 ## Icon Theme
-I personally use the [MoreWaita](https://github.com/somepaulo/MoreWaita) icon theme,
-it has a lot of symbolic icons, making the system look a lot nicer.
+i personally use the [MoreWaita](https://github.com/somepaulo/MoreWaita) icon theme,
+it has a lot of symbolic icons, making the system look a lot more adwaita, get it? :33
 
 ## Apps
-- [`valent`](https://valent.andyholmes.ca), desktop phone integration (notifications, calls, fs mounting, and a lot more!)
+- [`kdeconnect`](https://kdeconnect.kde.org), desktop phone integration (notifications, calls, fs mount and more)
 - [`zen-browser`](https://zen-browser.app), beautiful firefox-based web browser
 - [`neovim`](https://neovim.io), text editor I use for... editing text files
-- [`amberol`](https://gitlab.gnome.org/World/amberol), the music player (it's pretty, simple and fast)
-- [`vesktop`](https://vesktop.vencord.dev), the best discord client
+- [`euphonica`](https://github.com/htkhiem/euphonica), the music player (it's pretty, and it uses mpd)
+- [`dissent`](https://github.com/diamondburned/dissent), the best discord client
