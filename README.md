@@ -7,6 +7,7 @@ it includes the following configs(which can be installed separately):
 - `neovim`
 - `Hyprland`
 - `colorshell`
+- `zsh`
 
 also, the `Hyprland` config implements an [XDG Autostart](https://wiki.archlinux.org/title/XDG_Autostart)-like
 feature. it gets enabled automatically if the current session is not running under
