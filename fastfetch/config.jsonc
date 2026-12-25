@@ -6,7 +6,7 @@
       "right": 6,
       "left": 2
     },
-    "type": "kitty",
+    "type": "sixel",
     "source": "$XDG_CONFIG_HOME/fastfetch/images/mini_patchouli_reading.png",
     "width": 30
   },

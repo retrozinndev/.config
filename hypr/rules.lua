@@ -1,5 +1,8 @@
 -- See https://wiki.hyprland.org/Configuring/Window-Rules
 
+hl.layer_rule({
+    match = { namespace = "top-bar" };
+});
 
 -- Floating windows
 hl.window_rule({
@@ -60,7 +63,7 @@ hl.window_rule({
     workspace = "e";
 });
 hl.window_rule({
-    match = { class = "^((dev\\.vencord\\.)?[vV]esktop|(com\\.discordapp\\.)?[dD]iscord)$" };
+    match = { class = "^((dev\\.vencord\\.)?[vV]esktop|(com\\.discordapp\\.)?[dD]iscord|so\\.libdb\\.[Dd]issent)$" };
     workspace = "special:chat";
 });
 hl.window_rule({
@@ -93,6 +96,18 @@ hl.window_rule({
     name = "center-floating-apps";
     match = {
         class = "^(moe\\.launcher\\..*|org.gnome.Nautilus|com.github.rafostar.Clapper|io.mrarm.mcpelauncher-ui-qt|net.nokyan.Resources|org.gnome.TextEditor|nm-connection-editor|org.pulseaudio.pavucontrol|io.github.kaii_lb.Overskride|xdg-desktop-portal(-gtk)?|io.bassi.Amberol|warp-taskbar|org.gnome.seahorse.Application|com.saivert.pwvucontrol)$";
+    };
+
+    float = true;
+    animation = "gnomed";
+    size = { 1280, 720 };
+    center = true;
+});
+hl.window_rule({
+    name = "mini-zen-float";
+    match = {
+        class = "^(app\\.zen_browser\\.)?[Zz]en$";
+        title = ".*[Mm]ini [Zz]en"
     };
 
     float = true;
@@ -146,6 +161,12 @@ hl.window_rule({
 hl.window_rule({
     name = "fix-chromium-xwayland-popup-blur";
     match = { class = "^()$", title = "^()$" };
+
+    no_blur = true;
+});
+hl.window_rule({
+    name = "kdenlive";
+    match = { class = "org.kde.kdenlive" };
 
     no_blur = true;
 });

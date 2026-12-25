@@ -6,7 +6,6 @@ vim.pack.add({
     { src = "https://github.com/nvim-java/lua-async-await" },
 
     -- plugins
-    { src = "https://github.com/shaun-mathew/Chameleon.nvim" },
     { src = "https://github.com/nvim-neo-tree/neo-tree.nvim" },
     { src = "https://github.com/vyfor/cord.nvim" },
     { src = "https://github.com/echasnovski/mini.pick" },
@@ -18,7 +17,6 @@ vim.pack.add({
 });
 
 
-require("chameleon").setup();
 require("neo-tree").setup({
     filesystem = {
 	filtered_items = {

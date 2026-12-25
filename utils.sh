@@ -15,7 +15,7 @@
 # -------------
 config_dirs=(
     "hypr" 
-    "kitty" 
+    "foot" 
     "colorshell" 
     "fastfetch"
     "nvim"

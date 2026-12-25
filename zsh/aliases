@@ -1,4 +1,5 @@
 
 alias ls="ls -Aw1 --color=auto"
+alias watchblk="watch -n 1 lsblk"
 
 # vim:ft=sh

@@ -15,7 +15,7 @@ hl.bind("SUPER + M", hl.dsp.exec_cmd("colorshell toggle -w center-window"));
 hl.bind("SUPER + L", hl.dsp.exec_cmd("colorshell lock"));
 hl.bind("SUPER + V", hl.dsp.exec_cmd("colorshell runner -t '\\>'"));
 hl.bind("SUPER + W", hl.dsp.exec_cmd("colorshell runner -t '\\#'"));
-hl.bind("SUPER + K", hl.dsp.exec_cmd("kitty"));
+hl.bind("SUPER + K", hl.dsp.exec_cmd("foot"));
 hl.bind("SUPER + Q", hl.dsp.window.close());
 hl.bind("SUPER + E", hl.dsp.exec_cmd("nautilus"));
 hl.bind("SUPER + F", hl.dsp.window.float());

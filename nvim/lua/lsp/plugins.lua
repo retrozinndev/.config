@@ -8,6 +8,9 @@ vim.pack.add({
 require("lsp/completion");
 require("lsp/cmp");
 
+-- rustaceanvim
+require("lsp/rustacean");
+
 -- trouble.nvim
 require("trouble").setup();
 
